@@ -1,5 +1,7 @@
 # mundo-senai
 
+<img src="./images.jpg">
+
 O Mundo SENAI é um evento nacional anual e gratuito promovido pelo Serviço Nacional de Aprendizagem Industrial (SENAI), com o objetivo de abrir as portas de suas escolas para a comunidade, estudantes, profissionais e empresas.
 
 Durante o evento, as unidades do SENAI em todo o Brasil oferecem uma programação prática e interativa para apresentar o universo da educação profissional, da tecnologia e da inovação industrial.
